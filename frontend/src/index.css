@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+.input-box {
+  width: 100%;
+  background: white;
+  padding: 8px 12px;
+  color: #1f2937;
+  border-radius: 6px;
+  outline: none;
+  border: 1px solid #d1d5db;
+}
+
+.input-box:focus {
+  border-color: #10b981;
+  border-width: 2px;
+}
+
+.btn-primary {
+  width: 100%;
+  padding: 10px;
+  font-weight: 600;
+  border-radius: 6px;
+  color: white;
+}
